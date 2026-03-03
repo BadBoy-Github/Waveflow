@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Music Player</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="app-header">
+        <div class="app-title">
+          <span class="app-logo-dot"></span>
+          <span class="app-name">Waveflow</span>
+        </div>
+        <nav class="app-nav">
+          <button class="nav-btn nav-btn-active">Home</button>
+        </nav>
+      </header>
+
+      <main class="player-layout">
+        <section class="playlist">
+          <header class="playlist-header">
+            <div>
+              <h3>Now Playing Queue</h3>
+              <p class="playlist-subtitle">Double-click a track to start listening.</p>
+            </div>
+            <span class="playlist-count" id="playlist-count"></span>
+          </header>
+          <ul id="playlist-list"></ul>
+        </section>
+
+        <aside class="now-playing">
+          <div class="now-playing-info">
+            <span class="now-playing-label">Now playing</span>
+            <h2 id="track-title">No track selected</h2>
+            <p id="track-artist">Add songs to start listening</p>
+          </div>
+
+          <div class="progress-container">
+            <span id="current-time">0:00</span>
+            <div class="progress-bar-wrapper">
+              <div class="progress-bar-bg">
+                <div id="progress-bar" class="progress-bar-fill"></div>
+              </div>
+            </div>
+            <span id="total-duration">0:00</span>
+          </div>
+
+          <div class="controls">
+            <button id="prev-btn" class="control-btn icon-btn" aria-label="Previous song">
+              &#9198;
+            </button>
+            <button id="play-pause-btn" class="control-btn icon-btn primary" aria-label="Play or pause">
+              &#9654;
+            </button>
+            <button id="next-btn" class="control-btn icon-btn" aria-label="Next song">
+              &#9197;
+            </button>
+          </div>
+        </aside>
+      </main>
+
+      <div class="hint-card">
+        <span class="hint-text">Use Space, ←, → for quick control.</span>
+      </div>
+    </div>
+
+    <audio id="audio-element"></audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
